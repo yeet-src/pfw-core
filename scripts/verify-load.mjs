@@ -23,7 +23,6 @@ try {
     .bind("flows", { kind: "lru_hash" })
     .bind("vm.bss", { kind: "data" })
     .bind("tt_cells", { kind: "array" })
-    .bind("decode_jmp", { kind: "prog_array" })
     .attach("pfw_decode", { kind: "prog_array", map: "decode_jmp", index: 0 })
     .attach("pfw_match", { kind: "prog_array", map: "decode_jmp", index: 1 })
     .attach("pfw_resolve", { kind: "prog_array", map: "decode_jmp", index: 2 })
