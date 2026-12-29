@@ -48,7 +48,7 @@ const MAPS = {
   counters: { kind: "percpu_array" }, rule_enforced: { kind: "percpu_array" }, decide_hist: { kind: "percpu_array" }, rule_time: { kind: "percpu_array" }, stack: { kind: "percpu_array" },
   flows: { kind: "lru_hash" }, lpm: { kind: "lpm_trie" }, lpm6: { kind: "lpm_trie" },
   hashset: { kind: "hash" }, kv: { kind: "hash" }, bloom: { kind: "bloom_filter" },
-  "vm.bss": { kind: "data" }, decode_jmp: { kind: "prog_array" }, dispatch: { kind: "hash" }, dispatch_dst: { kind: "lpm_trie" }, stage_flows: { kind: "lru_hash" },
+  "vm.bss": { kind: "data" }, dispatch: { kind: "hash" }, dispatch_dst: { kind: "lpm_trie" }, stage_flows: { kind: "lru_hash" },
 };
 
 /* Counters in vm.bss worth reporting (all u64). */
